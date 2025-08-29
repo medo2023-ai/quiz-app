@@ -1,0 +1,210 @@
+{
+  "html": [
+    {
+      "question": "What does HTML stand for?",
+      "options": ["Hyper Text Markup Language", "High Text Machine Language", "Hyperlinks and Text Markup Language", "Home Tool Markup Language"],
+      "answer": "Hyper Text Markup Language"
+    },
+    {
+      "question": "Which tag is used to create a hyperlink?",
+      "options": ["<a>", "<link>", "<href>", "<url>"],
+      "answer": "<a>"
+    },
+    {
+      "question": "Which HTML element is used for the largest heading?",
+      "options": ["<h6>", "<heading>", "<h1>", "<head>"],
+      "answer": "<h1>"
+    },
+    {
+      "question": "Which attribute specifies an image source?",
+      "options": ["alt", "src", "href", "link"],
+      "answer": "src"
+    },
+    {
+      "question": "Which element is used to insert a line break?",
+      "options": ["<break>", "<lb>", "<br>", "<line>"],
+      "answer": "<br>"
+    },
+    {
+      "question": "Which element is used for a numbered list?",
+      "options": ["<ul>", "<ol>", "<dl>", "<list>"],
+      "answer": "<ol>"
+    },
+    {
+      "question": "Which attribute provides alternative text for an image?",
+      "options": ["title", "alt", "src", "desc"],
+      "answer": "alt"
+    },
+    {
+      "question": "Which tag is used to display a table row?",
+      "options": ["<td>", "<th>", "<tr>", "<row>"],
+      "answer": "<tr>"
+    },
+    {
+      "question": "Which tag defines a form input field?",
+      "options": ["<input>", "<field>", "<form>", "<textbox>"],
+      "answer": "<input>"
+    },
+    {
+      "question": "Which tag defines metadata in HTML?",
+      "options": ["<head>", "<meta>", "<title>", "<link>"],
+      "answer": "<meta>"
+    }
+  ],
+  "css": [
+    {
+      "question": "What does CSS stand for?",
+      "options": ["Cascading Style Sheets", "Colorful Style System", "Computer Style Sheets", "Creative Style Syntax"],
+      "answer": "Cascading Style Sheets"
+    },
+    {
+      "question": "Which property changes text color?",
+      "options": ["font-style", "text-color", "color", "font-color"],
+      "answer": "color"
+    },
+    {
+      "question": "Which property sets background color?",
+      "options": ["bgcolor", "background-color", "color", "bg"],
+      "answer": "background-color"
+    },
+    {
+      "question": "Which CSS unit is relative to the parent font size?",
+      "options": ["em", "px", "%", "cm"],
+      "answer": "em"
+    },
+    {
+      "question": "How do you select an element with id 'main'?",
+      "options": [".main", "#main", "main", "*main"],
+      "answer": "#main"
+    },
+    {
+      "question": "How do you select elements with class 'title'?",
+      "options": [".title", "#title", "title", "*title"],
+      "answer": ".title"
+    },
+    {
+      "question": "Which property controls text size?",
+      "options": ["font-size", "text-style", "size", "font-weight"],
+      "answer": "font-size"
+    },
+    {
+      "question": "Which property makes text bold?",
+      "options": ["font-weight", "bold", "text-bold", "weight"],
+      "answer": "font-weight"
+    },
+    {
+      "question": "Which value makes an element hidden?",
+      "options": ["hidden: true", "display: none", "visibility: hidden", "opacity: 0"],
+      "answer": "display: none"
+    },
+    {
+      "question": "Which property is used for rounded corners?",
+      "options": ["border-radius", "corner", "radius", "round"],
+      "answer": "border-radius"
+    }
+  ],
+  "javascript": [
+    {
+      "question": "Which keyword declares a variable in JavaScript?",
+      "options": ["var", "let", "const", "All of the above"],
+      "answer": "All of the above"
+    },
+    {
+      "question": "Which symbol is used for comments in JS?",
+      "options": ["//", "/* */", "<!-- -->", "#"],
+      "answer": "//"
+    },
+    {
+      "question": "Which method writes output to the console?",
+      "options": ["log()", "console.write()", "console.log()", "print()"],
+      "answer": "console.log()"
+    },
+    {
+      "question": "Which operator checks strict equality?",
+      "options": ["==", "===", "=", "!="],
+      "answer": "==="
+    },
+    {
+      "question": "Which function parses JSON string to object?",
+      "options": ["JSON.parse()", "JSON.stringify()", "parse.JSON()", "JSON.convert()"],
+      "answer": "JSON.parse()"
+    },
+    {
+      "question": "Which loop executes at least once?",
+      "options": ["for", "while", "do...while", "foreach"],
+      "answer": "do...while"
+    },
+    {
+      "question": "Which keyword exits a function?",
+      "options": ["stop", "break", "exit", "return"],
+      "answer": "return"
+    },
+    {
+      "question": "What is the default value of uninitialized variables?",
+      "options": ["null", "undefined", "0", "NaN"],
+      "answer": "undefined"
+    },
+    {
+      "question": "Which operator is used to concatenate strings?",
+      "options": ["+", "&", ".", ","],
+      "answer": "+"
+    },
+    {
+      "question": "Which object is the top-level in browser JS?",
+      "options": ["window", "document", "console", "global"],
+      "answer": "window"
+    }
+  ],
+  "accessibility": [
+    {
+      "question": "What does WCAG stand for?",
+      "options": ["Web Content Accessibility Guidelines", "Web Communication Access Guide", "Wide Content Accessibility Group", "Web Collaboration Accessibility Guidelines"],
+      "answer": "Web Content Accessibility Guidelines"
+    },
+    {
+      "question": "Which attribute describes images for screen readers?",
+      "options": ["title", "aria-label", "alt", "desc"],
+      "answer": "alt"
+    },
+    {
+      "question": "Which landmark role identifies main content?",
+      "options": ["banner", "contentinfo", "main", "navigation"],
+      "answer": "main"
+    },
+    {
+      "question": "Which HTML element is best for navigation menus?",
+      "options": ["<div>", "<ul>", "<nav>", "<menu>"],
+      "answer": "<nav>"
+    },
+    {
+      "question": "Which attribute provides a label for form inputs?",
+      "options": ["for", "aria-for", "id", "label"],
+      "answer": "for"
+    },
+    {
+      "question": "Which WCAG principle ensures content is usable?",
+      "options": ["Operable", "Readable", "Perceivable", "Robust"],
+      "answer": "Operable"
+    },
+    {
+      "question": "What does ARIA stand for?",
+      "options": ["Accessible Rich Internet Applications", "Accessible Rendered Interactive Apps", "Application Rendering Interactive Accessibility", "Advanced Responsive Internet Access"],
+      "answer": "Accessible Rich Internet Applications"
+    },
+    {
+      "question": "Which ARIA attribute hides elements from screen readers?",
+      "options": ["aria-hidden", "aria-off", "aria-disable", "hidden"],
+      "answer": "aria-hidden"
+    },
+    {
+      "question": "Which tool checks accessibility in Chrome?",
+      "options": ["Lighthouse", "DevTools Network", "Debugger", "PageSpeed"],
+      "answer": "Lighthouse"
+    },
+    {
+      "question": "Which HTML element defines a table caption?",
+      "options": ["<title>", "<caption>", "<head>", "<legend>"],
+      "answer": "<caption>"
+    }
+  ]
+}
